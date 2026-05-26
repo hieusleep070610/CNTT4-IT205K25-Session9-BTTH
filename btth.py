@@ -20,7 +20,7 @@ Nhập lựa chọn của bạn(1-4):""")
                 status = "Đạt"
             else:
                 status = "Không Đạt"
-            print(f"{branch_names[i]:<25} | {[i]:<15} | {status}")
+            print(f"{branch_names[i]:<25} | {daily_revenues[i]:<15} | {status}")
         print("-"*50)
         print(f"=> TỔNG DOANH THU TOÀN VÙNG: {total} VND")
     elif choice == "2":
@@ -41,5 +41,7 @@ Nhập lựa chọn của bạn(1-4):""")
         break
     else:
         print("Lựa chọn không hợp lệ")
+
+    
 
     
